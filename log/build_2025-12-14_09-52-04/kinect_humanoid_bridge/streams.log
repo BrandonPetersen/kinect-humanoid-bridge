@@ -1,0 +1,86 @@
+[0.006s] Invoking command in '/home/brandon/kinect-humanoid-bridge/build/kinect_humanoid_bridge': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake /home/brandon/kinect-humanoid-bridge -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/brandon/kinect-humanoid-bridge/install/kinect_humanoid_bridge
+[0.038s] -- The C compiler identification is GNU 11.4.0
+[0.066s] -- The CXX compiler identification is GNU 11.4.0
+[0.069s] -- Detecting C compiler ABI info
+[0.106s] -- Detecting C compiler ABI info - done
+[0.109s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.110s] -- Detecting C compile features
+[0.110s] -- Detecting C compile features - done
+[0.111s] -- Detecting CXX compiler ABI info
+[0.155s] -- Detecting CXX compiler ABI info - done
+[0.160s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.160s] -- Detecting CXX compile features
+[0.161s] -- Detecting CXX compile features - done
+[0.166s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.361s] -- Found Python3: /home/brandon/miniconda3/bin/python3 (found version "3.11.5") found components: Interpreter 
+[0.395s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.414s] -- Found rclcpp: 16.0.16 (/opt/ros/humble/share/rclcpp/cmake)
+[0.442s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.445s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.449s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.458s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.468s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.494s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.496s] -- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.640s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[0.669s] -- Found FastRTPS: /opt/ros/humble/include  
+[0.695s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.705s] -- Looking for pthread.h
+[0.809s] -- Looking for pthread.h - found
+[0.810s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[0.922s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[0.923s] -- Found Threads: TRUE  
+[0.967s] -- Found sensor_msgs: 4.9.0 (/opt/ros/humble/share/sensor_msgs/cmake)
+[0.984s] -- Found NiTE2:
+[0.985s] --   Include: /home/brandon/src/NiTE-Linux-x64-2.2/Include
+[0.985s] --   Library: /usr/local/lib/libNiTE2.so
+[0.987s] -- Found PkgConfig: /usr/bin/pkg-config (found version "0.29.2") 
+[0.987s] -- Checking for module 'libopenni2'
+[0.994s] --   Found libopenni2, version 2.2.0.3
+[1.076s] -- Configuring done
+[1.082s] -- Generating done
+[1.084s] -- Build files have been written to: /home/brandon/kinect-humanoid-bridge/build/kinect_humanoid_bridge
+[1.089s] Invoked command in '/home/brandon/kinect-humanoid-bridge/build/kinect_humanoid_bridge' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake /home/brandon/kinect-humanoid-bridge -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/brandon/kinect-humanoid-bridge/install/kinect_humanoid_bridge
+[1.090s] Invoking command in '/home/brandon/kinect-humanoid-bridge/build/kinect_humanoid_bridge': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake --build /home/brandon/kinect-humanoid-bridge/build/kinect_humanoid_bridge -- -j32 -l32
+[1.126s] [ 20%] Building CXX object CMakeFiles/kinect_humanoid_bridge.dir/src/ros_publisher.cpp.o
+[1.128s] [ 40%] Building CXX object CMakeFiles/kinect_humanoid_bridge.dir/src/kinect_tracker.cpp.o
+[4.144s] [ 60%] Linking CXX shared library libkinect_humanoid_bridge.so
+[4.225s] [ 60%] Built target kinect_humanoid_bridge
+[4.239s] [ 80%] Building CXX object CMakeFiles/kinect_tracker_node.dir/src/main.cpp.o
+[5.622s] [100%] Linking CXX executable kinect_tracker_node
+[5.687s] [100%] Built target kinect_tracker_node
+[5.694s] Invoked command in '/home/brandon/kinect-humanoid-bridge/build/kinect_humanoid_bridge' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake --build /home/brandon/kinect-humanoid-bridge/build/kinect_humanoid_bridge -- -j32 -l32
+[5.698s] Invoking command in '/home/brandon/kinect-humanoid-bridge/build/kinect_humanoid_bridge': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake --install /home/brandon/kinect-humanoid-bridge/build/kinect_humanoid_bridge
+[5.701s] -- Install configuration: "Release"
+[5.702s] -- Execute custom install script
+[5.702s] -- Symlinking: /home/brandon/kinect-humanoid-bridge/install/kinect_humanoid_bridge/lib/libkinect_humanoid_bridge.so
+[5.706s] -- Symlinking: /home/brandon/kinect-humanoid-bridge/install/kinect_humanoid_bridge/lib/kinect_humanoid_bridge/kinect_tracker_node
+[5.714s] -- Symlinking: /home/brandon/kinect-humanoid-bridge/install/kinect_humanoid_bridge/include/kinect_humanoid_bridge/kinect_tracker.h
+[5.722s] -- Symlinking: /home/brandon/kinect-humanoid-bridge/install/kinect_humanoid_bridge/include/kinect_humanoid_bridge/ros_publisher.h
+[5.734s] -- Symlinking: /home/brandon/kinect-humanoid-bridge/install/kinect_humanoid_bridge/include/kinect_humanoid_bridge/skeleton_data.h
+[5.742s] -- Symlinking: /home/brandon/kinect-humanoid-bridge/install/kinect_humanoid_bridge/share/kinect_humanoid_bridge/launch/kinect_tracker.launch
+[5.748s] -- Symlinking: /home/brandon/kinect-humanoid-bridge/install/kinect_humanoid_bridge/share/kinect_humanoid_bridge/config/kinect_config.yaml
+[5.757s] -- Symlinking: /home/brandon/kinect-humanoid-bridge/install/kinect_humanoid_bridge/share/kinect_humanoid_bridge/config/retargeting_config.yaml
+[5.762s] -- Symlinking: /home/brandon/kinect-humanoid-bridge/install/kinect_humanoid_bridge/lib/kinect_humanoid_bridge/rosbag_to_npz.py
+[5.766s] -- Symlinking: /home/brandon/kinect-humanoid-bridge/install/kinect_humanoid_bridge/lib/kinect_humanoid_bridge/visualize_data.py
+[5.770s] -- Symlinking: /home/brandon/kinect-humanoid-bridge/install/kinect_humanoid_bridge/share/kinect_humanoid_bridge/environment/library_path.sh
+[5.776s] -- Symlinking: /home/brandon/kinect-humanoid-bridge/install/kinect_humanoid_bridge/share/kinect_humanoid_bridge/environment/library_path.dsv
+[5.788s] -- Symlinking: /home/brandon/kinect-humanoid-bridge/install/kinect_humanoid_bridge/share/ament_index/resource_index/package_run_dependencies/kinect_humanoid_bridge
+[5.808s] -- Symlinking: /home/brandon/kinect-humanoid-bridge/install/kinect_humanoid_bridge/share/ament_index/resource_index/parent_prefix_path/kinect_humanoid_bridge
+[5.816s] -- Symlinking: /home/brandon/kinect-humanoid-bridge/install/kinect_humanoid_bridge/share/kinect_humanoid_bridge/environment/ament_prefix_path.sh
+[5.823s] -- Symlinking: /home/brandon/kinect-humanoid-bridge/install/kinect_humanoid_bridge/share/kinect_humanoid_bridge/environment/ament_prefix_path.dsv
+[5.833s] -- Symlinking: /home/brandon/kinect-humanoid-bridge/install/kinect_humanoid_bridge/share/kinect_humanoid_bridge/environment/path.sh
+[5.844s] -- Symlinking: /home/brandon/kinect-humanoid-bridge/install/kinect_humanoid_bridge/share/kinect_humanoid_bridge/environment/path.dsv
+[5.856s] -- Symlinking: /home/brandon/kinect-humanoid-bridge/install/kinect_humanoid_bridge/share/kinect_humanoid_bridge/local_setup.bash
+[5.869s] -- Symlinking: /home/brandon/kinect-humanoid-bridge/install/kinect_humanoid_bridge/share/kinect_humanoid_bridge/local_setup.sh
+[5.881s] -- Symlinking: /home/brandon/kinect-humanoid-bridge/install/kinect_humanoid_bridge/share/kinect_humanoid_bridge/local_setup.zsh
+[5.897s] -- Symlinking: /home/brandon/kinect-humanoid-bridge/install/kinect_humanoid_bridge/share/kinect_humanoid_bridge/local_setup.dsv
+[5.913s] -- Symlinking: /home/brandon/kinect-humanoid-bridge/install/kinect_humanoid_bridge/share/kinect_humanoid_bridge/package.dsv
+[5.923s] -- Symlinking: /home/brandon/kinect-humanoid-bridge/install/kinect_humanoid_bridge/share/ament_index/resource_index/packages/kinect_humanoid_bridge
+[5.930s] -- Symlinking: /home/brandon/kinect-humanoid-bridge/install/kinect_humanoid_bridge/share/kinect_humanoid_bridge/cmake/ament_cmake_export_include_directories-extras.cmake
+[5.939s] -- Symlinking: /home/brandon/kinect-humanoid-bridge/install/kinect_humanoid_bridge/share/kinect_humanoid_bridge/cmake/ament_cmake_export_libraries-extras.cmake
+[5.945s] -- Symlinking: /home/brandon/kinect-humanoid-bridge/install/kinect_humanoid_bridge/share/kinect_humanoid_bridge/cmake/ament_cmake_export_dependencies-extras.cmake
+[5.952s] -- Symlinking: /home/brandon/kinect-humanoid-bridge/install/kinect_humanoid_bridge/share/kinect_humanoid_bridge/cmake/kinect_humanoid_bridgeConfig.cmake
+[5.968s] -- Symlinking: /home/brandon/kinect-humanoid-bridge/install/kinect_humanoid_bridge/share/kinect_humanoid_bridge/cmake/kinect_humanoid_bridgeConfig-version.cmake
+[5.986s] -- Symlinking: /home/brandon/kinect-humanoid-bridge/install/kinect_humanoid_bridge/share/kinect_humanoid_bridge/package.xml
+[6.003s] Invoked command in '/home/brandon/kinect-humanoid-bridge/build/kinect_humanoid_bridge' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake --install /home/brandon/kinect-humanoid-bridge/build/kinect_humanoid_bridge

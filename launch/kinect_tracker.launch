@@ -1,0 +1,25 @@
+<?xml version="1.0"?>
+<launch>
+  <!-- Arguments -->
+  <arg name="publish_rate" default="30.0" />
+  <arg name="config_file" default="$(find kinect_humanoid_bridge)/config/kinect_config.yaml" />
+
+  <!-- Load parameters -->
+  <rosparam command="load" file="$(arg config_file)" />
+
+  <!-- Start Kinect tracker node -->
+  <node name="kinect_tracker" pkg="kinect_humanoid_bridge" type="kinect_tracker_node" output="screen">
+    <param name="publish_rate" value="$(arg publish_rate)" />
+  </node>
+
+  <!-- Optional: Start RViz for visualization -->
+  <arg name="rviz" default="false" />
+  <node if="$(arg rviz)" name="rviz" pkg="rviz" type="rviz" args="-d $(find kinect_humanoid_bridge)/config/kinect_skeleton.rviz" />
+
+  <!-- Optional: Start recording immediately -->
+  <arg name="record" default="false" />
+  <arg name="record_file" default="$(env HOME)/kinect_data.bag" />
+  <node if="$(arg record)" name="rosbag_record" pkg="rosbag" type="record"
+        args="-O $(arg record_file) /kinect/skeleton /kinect/joint_states /kinect/poses /kinect/status" />
+
+</launch>

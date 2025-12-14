@@ -1,0 +1,105 @@
+# Human-to-Robot Retargeting Configuration
+
+# Robot models supported
+robots:
+  g1:
+    name: "Unitree G1"
+    num_joints: 29
+    num_bodies: 14
+
+    # Joint limits (radians)
+    joint_limits:
+      # Legs
+      hip_pitch: [-1.57, 1.57]
+      hip_roll: [-0.52, 0.52]
+      hip_yaw: [-0.52, 0.52]
+      knee: [0.0, 2.356]
+      ankle_pitch: [-0.52, 0.52]
+      ankle_roll: [-0.26, 0.26]
+
+      # Waist
+      waist_yaw: [-1.57, 1.57]
+      waist_roll: [-0.52, 0.52]
+      waist_pitch: [-0.52, 0.52]
+
+      # Arms
+      shoulder_pitch: [-2.356, 2.356]
+      shoulder_roll: [-1.57, 1.57]
+      shoulder_yaw: [-1.57, 1.57]
+      elbow: [0.0, 2.618]
+      wrist_roll: [-1.57, 1.57]
+      wrist_pitch: [-0.79, 0.79]
+      wrist_yaw: [-1.57, 1.57]
+
+    # Scaling factors (human to robot limb length ratios)
+    limb_scaling:
+      upper_arm: 0.85    # Robot upper arm / human upper arm
+      forearm: 0.85      # Robot forearm / human forearm
+      thigh: 0.90        # Robot thigh / human thigh
+      shin: 0.90         # Robot shin / human shin
+
+    # Default pose (safe standing position)
+    default_pose:
+      # Legs
+      left_hip_pitch: -0.312
+      left_hip_roll: 0.0
+      left_hip_yaw: 0.0
+      left_knee: 0.669
+      left_ankle_pitch: -0.363
+      left_ankle_roll: 0.0
+
+      right_hip_pitch: -0.312
+      right_hip_roll: 0.0
+      right_hip_yaw: 0.0
+      right_knee: 0.669
+      right_ankle_pitch: -0.363
+      right_ankle_roll: 0.0
+
+      # Waist
+      waist_yaw: 0.0
+      waist_roll: 0.0
+      waist_pitch: 0.0
+
+      # Arms
+      left_shoulder_pitch: 0.2
+      left_shoulder_roll: 0.2
+      left_shoulder_yaw: 0.0
+      left_elbow: 0.6
+      left_wrist_roll: 0.0
+      left_wrist_pitch: 0.0
+      left_wrist_yaw: 0.0
+
+      right_shoulder_pitch: 0.2
+      right_shoulder_roll: -0.2
+      right_shoulder_yaw: 0.0
+      right_elbow: 0.6
+      right_wrist_roll: 0.0
+      right_wrist_pitch: 0.0
+      right_wrist_yaw: 0.0
+
+# Retargeting method
+retargeting:
+  method: "inverse_kinematics"  # Options: "inverse_kinematics", "direct_mapping"
+
+  # IK parameters
+  ik:
+    max_iterations: 100
+    tolerance: 0.001
+    damping: 0.01
+
+  # Filtering
+  filtering:
+    enabled: true
+    type: "exponential"  # Options: "exponential", "moving_average", "kalman"
+    alpha: 0.3  # Smoothing factor for exponential filter
+
+# Conversion settings
+conversion:
+  # Resampling
+  target_fps: 50.0
+
+  # Velocity computation
+  velocity_method: "numerical_gradient"  # Options: "numerical_gradient", "finite_difference"
+
+  # Coordinate frame
+  world_frame_z_up: true  # Isaac Lab uses Z-up convention

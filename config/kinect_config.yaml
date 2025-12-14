@@ -1,0 +1,34 @@
+# Kinect Tracker Configuration
+
+# Publishing rate (Hz)
+publish_rate: 30.0
+
+# Frame IDs
+kinect_frame_id: "kinect2_link"
+world_frame_id: "world"
+
+# Skeleton tracking parameters
+skeleton:
+  # Minimum confidence threshold for valid joints (0.0 - 1.0)
+  min_confidence: 0.5
+
+  # Minimum number of tracked joints required for valid skeleton
+  min_tracked_joints: 10
+
+  # Smoothing factor for positions (0.0 = no smoothing, 1.0 = max smoothing)
+  smoothing_factor: 0.3
+
+# ROS topics
+topics:
+  skeleton: "/kinect/skeleton"
+  joint_states: "/kinect/joint_states"
+  poses: "/kinect/poses"
+  status: "/kinect/status"
+
+# Coordinate system conversion
+# Kinect uses: X right, Y up, Z forward (camera frame)
+# ROS uses: X forward, Y left, Z up (world frame)
+coordinate_transform:
+  enabled: true
+  # Rotation from Kinect frame to world frame (quaternion: w,x,y,z)
+  rotation: [0.5, -0.5, 0.5, -0.5]  # 90° rotations to align with world frame

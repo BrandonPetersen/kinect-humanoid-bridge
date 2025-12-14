@@ -1,0 +1,154 @@
+[0.000000] (-) TimerEvent: {}
+[0.000106] (kinect_humanoid_bridge) JobQueued: {'identifier': 'kinect_humanoid_bridge', 'dependencies': OrderedDict()}
+[0.000288] (kinect_humanoid_bridge) JobStarted: {'identifier': 'kinect_humanoid_bridge'}
+[0.005153] (kinect_humanoid_bridge) JobProgress: {'identifier': 'kinect_humanoid_bridge', 'progress': 'cmake'}
+[0.005478] (kinect_humanoid_bridge) Command: {'cmd': ['/usr/bin/cmake', '/home/brandon/kinect-humanoid-bridge', '-DAMENT_CMAKE_SYMLINK_INSTALL=1', '-DCMAKE_INSTALL_PREFIX=/home/brandon/kinect-humanoid-bridge/install/kinect_humanoid_bridge'], 'cwd': '/home/brandon/kinect-humanoid-bridge/build/kinect_humanoid_bridge', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('CONDA_PROMPT_MODIFIER', '(base)'), ('USER', 'brandon'), ('CLAUDE_CODE_ENTRYPOINT', 'cli'), ('GIT_EDITOR', 'true'), ('XDG_SESSION_TYPE', 'x11'), ('SHLVL', '2'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/brandon'), ('CONDA_SHLVL', '1'), ('OLDPWD', '/home/brandon/kinect-humanoid-bridge'), ('DESKTOP_SESSION', 'ubuntu'), ('NVM_BIN', '/home/brandon/.nvm/versions/node/v22.18.0/bin'), ('NVM_INC', '/home/brandon/.nvm/versions/node/v22.18.0/include/node'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('SYSTEMD_EXEC_PID', '2939'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('_CE_M', ''), ('NVM_DIR', '/home/brandon/.nvm'), ('MANDATORY_PATH', '/usr/share/gconf/ubuntu.mandatory.path'), ('IM_CONFIG_PHASE', '1'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'brandon'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('DEFAULTS_PATH', '/usr/share/gconf/ubuntu.default.path'), ('USERNAME', 'brandon'), ('TERM', 'xterm-256color'), ('OTEL_EXPORTER_OTLP_METRICS_TEMPORALITY_PREFERENCE', 'delta'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('_CE_CONDA', ''), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/home/brandon/.nvm/versions/node/v22.18.0/bin:/home/brandon/miniconda3/bin:/home/brandon/miniconda3/condabin:/opt/ros/humble/bin:/home/brandon/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/simPC:@/tmp/.ICE-unix/2909,unix/simPC:/tmp/.ICE-unix/2909'), ('COREPACK_ENABLE_AUTO_PIN', '0'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/6a2027d8_6736_45b2_acbb_1a1489d34e36'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':1'), ('NoDefaultCurrentDirectoryInExePath', '1'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.88'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/brandon/miniconda3/bin/python'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('CONDA_DEFAULT_ENV', 'base'), ('CLAUDECODE', '1'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/brandon/kinect-humanoid-bridge/build/kinect_humanoid_bridge'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CONDA_EXE', '/home/brandon/miniconda3/bin/conda'), ('NVM_CD_FLAGS', ''), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('CONDA_PREFIX', '/home/brandon/miniconda3'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.038452] (kinect_humanoid_bridge) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[0.065863] (kinect_humanoid_bridge) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[0.069274] (kinect_humanoid_bridge) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.099945] (-) TimerEvent: {}
+[0.106370] (kinect_humanoid_bridge) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.109638] (kinect_humanoid_bridge) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.109790] (kinect_humanoid_bridge) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.109946] (kinect_humanoid_bridge) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.111295] (kinect_humanoid_bridge) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.154905] (kinect_humanoid_bridge) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.160390] (kinect_humanoid_bridge) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.160618] (kinect_humanoid_bridge) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.160940] (kinect_humanoid_bridge) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.166659] (kinect_humanoid_bridge) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.200060] (-) TimerEvent: {}
+[0.300212] (-) TimerEvent: {}
+[0.360919] (kinect_humanoid_bridge) StdoutLine: {'line': b'-- Found Python3: /home/brandon/miniconda3/bin/python3 (found version "3.11.5") found components: Interpreter \n'}
+[0.395616] (kinect_humanoid_bridge) StdoutLine: {'line': b'-- Override CMake install command with custom implementation using symlinks instead of copying resources\n'}
+[0.400320] (-) TimerEvent: {}
+[0.414646] (kinect_humanoid_bridge) StdoutLine: {'line': b'-- Found rclcpp: 16.0.16 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[0.442032] (kinect_humanoid_bridge) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[0.444810] (kinect_humanoid_bridge) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[0.449684] (kinect_humanoid_bridge) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[0.458567] (kinect_humanoid_bridge) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.468390] (kinect_humanoid_bridge) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.494281] (kinect_humanoid_bridge) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[0.495981] (kinect_humanoid_bridge) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[0.500384] (-) TimerEvent: {}
+[0.600626] (-) TimerEvent: {}
+[0.639588] (kinect_humanoid_bridge) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  \n'}
+[0.668703] (kinect_humanoid_bridge) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/humble/include  \n'}
+[0.695195] (kinect_humanoid_bridge) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[0.700734] (-) TimerEvent: {}
+[0.705113] (kinect_humanoid_bridge) StdoutLine: {'line': b'-- Looking for pthread.h\n'}
+[0.800950] (-) TimerEvent: {}
+[0.809221] (kinect_humanoid_bridge) StdoutLine: {'line': b'-- Looking for pthread.h - found\n'}
+[0.810021] (kinect_humanoid_bridge) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[0.901069] (-) TimerEvent: {}
+[0.921863] (kinect_humanoid_bridge) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success\n'}
+[0.923217] (kinect_humanoid_bridge) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[0.967112] (kinect_humanoid_bridge) StdoutLine: {'line': b'-- Found sensor_msgs: 4.9.0 (/opt/ros/humble/share/sensor_msgs/cmake)\n'}
+[0.984720] (kinect_humanoid_bridge) StdoutLine: {'line': b'-- Found NiTE2:\n'}
+[0.984790] (kinect_humanoid_bridge) StdoutLine: {'line': b'--   Include: /home/brandon/src/NiTE-Linux-x64-2.2/Include\n'}
+[0.984814] (kinect_humanoid_bridge) StdoutLine: {'line': b'--   Library: /usr/local/lib/libNiTE2.so\n'}
+[0.987052] (kinect_humanoid_bridge) StdoutLine: {'line': b'-- Found PkgConfig: /usr/bin/pkg-config (found version "0.29.2") \n'}
+[0.987405] (kinect_humanoid_bridge) StdoutLine: {'line': b"-- Checking for module 'libopenni2'\n"}
+[0.994672] (kinect_humanoid_bridge) StdoutLine: {'line': b'--   Found libopenni2, version 2.2.0.3\n'}
+[1.001189] (-) TimerEvent: {}
+[1.076397] (kinect_humanoid_bridge) StdoutLine: {'line': b'-- Configuring done\n'}
+[1.082411] (kinect_humanoid_bridge) StdoutLine: {'line': b'-- Generating done\n'}
+[1.084549] (kinect_humanoid_bridge) StdoutLine: {'line': b'-- Build files have been written to: /home/brandon/kinect-humanoid-bridge/build/kinect_humanoid_bridge\n'}
+[1.089521] (kinect_humanoid_bridge) CommandEnded: {'returncode': 0}
+[1.089925] (kinect_humanoid_bridge) JobProgress: {'identifier': 'kinect_humanoid_bridge', 'progress': 'build'}
+[1.089936] (kinect_humanoid_bridge) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/brandon/kinect-humanoid-bridge/build/kinect_humanoid_bridge', '--', '-j32', '-l32'], 'cwd': '/home/brandon/kinect-humanoid-bridge/build/kinect_humanoid_bridge', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('CONDA_PROMPT_MODIFIER', '(base)'), ('USER', 'brandon'), ('CLAUDE_CODE_ENTRYPOINT', 'cli'), ('GIT_EDITOR', 'true'), ('XDG_SESSION_TYPE', 'x11'), ('SHLVL', '2'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/brandon'), ('CONDA_SHLVL', '1'), ('OLDPWD', '/home/brandon/kinect-humanoid-bridge'), ('DESKTOP_SESSION', 'ubuntu'), ('NVM_BIN', '/home/brandon/.nvm/versions/node/v22.18.0/bin'), ('NVM_INC', '/home/brandon/.nvm/versions/node/v22.18.0/include/node'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('SYSTEMD_EXEC_PID', '2939'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('_CE_M', ''), ('NVM_DIR', '/home/brandon/.nvm'), ('MANDATORY_PATH', '/usr/share/gconf/ubuntu.mandatory.path'), ('IM_CONFIG_PHASE', '1'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'brandon'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('DEFAULTS_PATH', '/usr/share/gconf/ubuntu.default.path'), ('USERNAME', 'brandon'), ('TERM', 'xterm-256color'), ('OTEL_EXPORTER_OTLP_METRICS_TEMPORALITY_PREFERENCE', 'delta'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('_CE_CONDA', ''), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/home/brandon/.nvm/versions/node/v22.18.0/bin:/home/brandon/miniconda3/bin:/home/brandon/miniconda3/condabin:/opt/ros/humble/bin:/home/brandon/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/simPC:@/tmp/.ICE-unix/2909,unix/simPC:/tmp/.ICE-unix/2909'), ('COREPACK_ENABLE_AUTO_PIN', '0'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/6a2027d8_6736_45b2_acbb_1a1489d34e36'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':1'), ('NoDefaultCurrentDirectoryInExePath', '1'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.88'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/brandon/miniconda3/bin/python'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('CONDA_DEFAULT_ENV', 'base'), ('CLAUDECODE', '1'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/brandon/kinect-humanoid-bridge/build/kinect_humanoid_bridge'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CONDA_EXE', '/home/brandon/miniconda3/bin/conda'), ('NVM_CD_FLAGS', ''), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('CONDA_PREFIX', '/home/brandon/miniconda3'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[1.101258] (-) TimerEvent: {}
+[1.126595] (kinect_humanoid_bridge) StdoutLine: {'line': b'[ 20%] Building CXX object CMakeFiles/kinect_humanoid_bridge.dir/src/ros_publisher.cpp.o\n'}
+[1.127741] (kinect_humanoid_bridge) StdoutLine: {'line': b'[ 40%] Building CXX object CMakeFiles/kinect_humanoid_bridge.dir/src/kinect_tracker.cpp.o\n'}
+[1.201404] (-) TimerEvent: {}
+[1.301591] (-) TimerEvent: {}
+[1.401779] (-) TimerEvent: {}
+[1.501966] (-) TimerEvent: {}
+[1.602122] (-) TimerEvent: {}
+[1.702324] (-) TimerEvent: {}
+[1.802517] (-) TimerEvent: {}
+[1.902831] (-) TimerEvent: {}
+[2.003032] (-) TimerEvent: {}
+[2.103228] (-) TimerEvent: {}
+[2.203443] (-) TimerEvent: {}
+[2.303627] (-) TimerEvent: {}
+[2.403816] (-) TimerEvent: {}
+[2.504009] (-) TimerEvent: {}
+[2.604191] (-) TimerEvent: {}
+[2.704385] (-) TimerEvent: {}
+[2.804588] (-) TimerEvent: {}
+[2.904774] (-) TimerEvent: {}
+[3.004965] (-) TimerEvent: {}
+[3.105171] (-) TimerEvent: {}
+[3.205358] (-) TimerEvent: {}
+[3.305542] (-) TimerEvent: {}
+[3.405725] (-) TimerEvent: {}
+[3.505920] (-) TimerEvent: {}
+[3.606127] (-) TimerEvent: {}
+[3.706320] (-) TimerEvent: {}
+[3.806523] (-) TimerEvent: {}
+[3.906718] (-) TimerEvent: {}
+[4.006909] (-) TimerEvent: {}
+[4.107120] (-) TimerEvent: {}
+[4.144205] (kinect_humanoid_bridge) StdoutLine: {'line': b'[ 60%] Linking CXX shared library libkinect_humanoid_bridge.so\n'}
+[4.207242] (-) TimerEvent: {}
+[4.225608] (kinect_humanoid_bridge) StdoutLine: {'line': b'[ 60%] Built target kinect_humanoid_bridge\n'}
+[4.238854] (kinect_humanoid_bridge) StdoutLine: {'line': b'[ 80%] Building CXX object CMakeFiles/kinect_tracker_node.dir/src/main.cpp.o\n'}
+[4.307374] (-) TimerEvent: {}
+[4.407493] (-) TimerEvent: {}
+[4.507621] (-) TimerEvent: {}
+[4.607743] (-) TimerEvent: {}
+[4.707901] (-) TimerEvent: {}
+[4.808057] (-) TimerEvent: {}
+[4.908145] (-) TimerEvent: {}
+[5.008269] (-) TimerEvent: {}
+[5.108456] (-) TimerEvent: {}
+[5.208620] (-) TimerEvent: {}
+[5.308811] (-) TimerEvent: {}
+[5.408997] (-) TimerEvent: {}
+[5.509145] (-) TimerEvent: {}
+[5.609336] (-) TimerEvent: {}
+[5.622095] (kinect_humanoid_bridge) StdoutLine: {'line': b'[100%] Linking CXX executable kinect_tracker_node\n'}
+[5.687088] (kinect_humanoid_bridge) StdoutLine: {'line': b'[100%] Built target kinect_tracker_node\n'}
+[5.693783] (kinect_humanoid_bridge) CommandEnded: {'returncode': 0}
+[5.694500] (kinect_humanoid_bridge) JobProgress: {'identifier': 'kinect_humanoid_bridge', 'progress': 'install'}
+[5.698207] (kinect_humanoid_bridge) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/brandon/kinect-humanoid-bridge/build/kinect_humanoid_bridge'], 'cwd': '/home/brandon/kinect-humanoid-bridge/build/kinect_humanoid_bridge', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('CONDA_PROMPT_MODIFIER', '(base)'), ('USER', 'brandon'), ('CLAUDE_CODE_ENTRYPOINT', 'cli'), ('GIT_EDITOR', 'true'), ('XDG_SESSION_TYPE', 'x11'), ('SHLVL', '2'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/brandon'), ('CONDA_SHLVL', '1'), ('OLDPWD', '/home/brandon/kinect-humanoid-bridge'), ('DESKTOP_SESSION', 'ubuntu'), ('NVM_BIN', '/home/brandon/.nvm/versions/node/v22.18.0/bin'), ('NVM_INC', '/home/brandon/.nvm/versions/node/v22.18.0/include/node'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('SYSTEMD_EXEC_PID', '2939'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('_CE_M', ''), ('NVM_DIR', '/home/brandon/.nvm'), ('MANDATORY_PATH', '/usr/share/gconf/ubuntu.mandatory.path'), ('IM_CONFIG_PHASE', '1'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'brandon'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('DEFAULTS_PATH', '/usr/share/gconf/ubuntu.default.path'), ('USERNAME', 'brandon'), ('TERM', 'xterm-256color'), ('OTEL_EXPORTER_OTLP_METRICS_TEMPORALITY_PREFERENCE', 'delta'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('_CE_CONDA', ''), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/home/brandon/.nvm/versions/node/v22.18.0/bin:/home/brandon/miniconda3/bin:/home/brandon/miniconda3/condabin:/opt/ros/humble/bin:/home/brandon/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/simPC:@/tmp/.ICE-unix/2909,unix/simPC:/tmp/.ICE-unix/2909'), ('COREPACK_ENABLE_AUTO_PIN', '0'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/6a2027d8_6736_45b2_acbb_1a1489d34e36'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':1'), ('NoDefaultCurrentDirectoryInExePath', '1'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.88'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/brandon/miniconda3/bin/python'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('CONDA_DEFAULT_ENV', 'base'), ('CLAUDECODE', '1'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/brandon/kinect-humanoid-bridge/build/kinect_humanoid_bridge'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CONDA_EXE', '/home/brandon/miniconda3/bin/conda'), ('NVM_CD_FLAGS', ''), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('CONDA_PREFIX', '/home/brandon/miniconda3'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[5.701649] (kinect_humanoid_bridge) StdoutLine: {'line': b'-- Install configuration: "Release"\n'}
+[5.701905] (kinect_humanoid_bridge) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[5.702040] (kinect_humanoid_bridge) StdoutLine: {'line': b'-- Symlinking: /home/brandon/kinect-humanoid-bridge/install/kinect_humanoid_bridge/lib/libkinect_humanoid_bridge.so\n'}
+[5.706643] (kinect_humanoid_bridge) StdoutLine: {'line': b'-- Symlinking: /home/brandon/kinect-humanoid-bridge/install/kinect_humanoid_bridge/lib/kinect_humanoid_bridge/kinect_tracker_node\n'}
+[5.709390] (-) TimerEvent: {}
+[5.714160] (kinect_humanoid_bridge) StdoutLine: {'line': b'-- Symlinking: /home/brandon/kinect-humanoid-bridge/install/kinect_humanoid_bridge/include/kinect_humanoid_bridge/kinect_tracker.h\n'}
+[5.722272] (kinect_humanoid_bridge) StdoutLine: {'line': b'-- Symlinking: /home/brandon/kinect-humanoid-bridge/install/kinect_humanoid_bridge/include/kinect_humanoid_bridge/ros_publisher.h\n'}
+[5.733762] (kinect_humanoid_bridge) StdoutLine: {'line': b'-- Symlinking: /home/brandon/kinect-humanoid-bridge/install/kinect_humanoid_bridge/include/kinect_humanoid_bridge/skeleton_data.h\n'}
+[5.742114] (kinect_humanoid_bridge) StdoutLine: {'line': b'-- Symlinking: /home/brandon/kinect-humanoid-bridge/install/kinect_humanoid_bridge/share/kinect_humanoid_bridge/launch/kinect_tracker.launch\n'}
+[5.748574] (kinect_humanoid_bridge) StdoutLine: {'line': b'-- Symlinking: /home/brandon/kinect-humanoid-bridge/install/kinect_humanoid_bridge/share/kinect_humanoid_bridge/config/kinect_config.yaml\n'}
+[5.756861] (kinect_humanoid_bridge) StdoutLine: {'line': b'-- Symlinking: /home/brandon/kinect-humanoid-bridge/install/kinect_humanoid_bridge/share/kinect_humanoid_bridge/config/retargeting_config.yaml\n'}
+[5.762032] (kinect_humanoid_bridge) StdoutLine: {'line': b'-- Symlinking: /home/brandon/kinect-humanoid-bridge/install/kinect_humanoid_bridge/lib/kinect_humanoid_bridge/rosbag_to_npz.py\n'}
+[5.766371] (kinect_humanoid_bridge) StdoutLine: {'line': b'-- Symlinking: /home/brandon/kinect-humanoid-bridge/install/kinect_humanoid_bridge/lib/kinect_humanoid_bridge/visualize_data.py\n'}
+[5.770589] (kinect_humanoid_bridge) StdoutLine: {'line': b'-- Symlinking: /home/brandon/kinect-humanoid-bridge/install/kinect_humanoid_bridge/share/kinect_humanoid_bridge/environment/library_path.sh\n'}
+[5.776480] (kinect_humanoid_bridge) StdoutLine: {'line': b'-- Symlinking: /home/brandon/kinect-humanoid-bridge/install/kinect_humanoid_bridge/share/kinect_humanoid_bridge/environment/library_path.dsv\n'}
+[5.788425] (kinect_humanoid_bridge) StdoutLine: {'line': b'-- Symlinking: /home/brandon/kinect-humanoid-bridge/install/kinect_humanoid_bridge/share/ament_index/resource_index/package_run_dependencies/kinect_humanoid_bridge\n'}
+[5.807678] (kinect_humanoid_bridge) StdoutLine: {'line': b'-- Symlinking: /home/brandon/kinect-humanoid-bridge/install/kinect_humanoid_bridge/share/ament_index/resource_index/parent_prefix_path/kinect_humanoid_bridge\n'}
+[5.809528] (-) TimerEvent: {}
+[5.816695] (kinect_humanoid_bridge) StdoutLine: {'line': b'-- Symlinking: /home/brandon/kinect-humanoid-bridge/install/kinect_humanoid_bridge/share/kinect_humanoid_bridge/environment/ament_prefix_path.sh\n'}
+[5.823168] (kinect_humanoid_bridge) StdoutLine: {'line': b'-- Symlinking: /home/brandon/kinect-humanoid-bridge/install/kinect_humanoid_bridge/share/kinect_humanoid_bridge/environment/ament_prefix_path.dsv\n'}
+[5.833049] (kinect_humanoid_bridge) StdoutLine: {'line': b'-- Symlinking: /home/brandon/kinect-humanoid-bridge/install/kinect_humanoid_bridge/share/kinect_humanoid_bridge/environment/path.sh\n'}
+[5.843967] (kinect_humanoid_bridge) StdoutLine: {'line': b'-- Symlinking: /home/brandon/kinect-humanoid-bridge/install/kinect_humanoid_bridge/share/kinect_humanoid_bridge/environment/path.dsv\n'}
+[5.856025] (kinect_humanoid_bridge) StdoutLine: {'line': b'-- Symlinking: /home/brandon/kinect-humanoid-bridge/install/kinect_humanoid_bridge/share/kinect_humanoid_bridge/local_setup.bash\n'}
+[5.869006] (kinect_humanoid_bridge) StdoutLine: {'line': b'-- Symlinking: /home/brandon/kinect-humanoid-bridge/install/kinect_humanoid_bridge/share/kinect_humanoid_bridge/local_setup.sh\n'}
+[5.880788] (kinect_humanoid_bridge) StdoutLine: {'line': b'-- Symlinking: /home/brandon/kinect-humanoid-bridge/install/kinect_humanoid_bridge/share/kinect_humanoid_bridge/local_setup.zsh\n'}
+[5.897726] (kinect_humanoid_bridge) StdoutLine: {'line': b'-- Symlinking: /home/brandon/kinect-humanoid-bridge/install/kinect_humanoid_bridge/share/kinect_humanoid_bridge/local_setup.dsv\n'}
+[5.909656] (-) TimerEvent: {}
+[5.912628] (kinect_humanoid_bridge) StdoutLine: {'line': b'-- Symlinking: /home/brandon/kinect-humanoid-bridge/install/kinect_humanoid_bridge/share/kinect_humanoid_bridge/package.dsv\n'}
+[5.923308] (kinect_humanoid_bridge) StdoutLine: {'line': b'-- Symlinking: /home/brandon/kinect-humanoid-bridge/install/kinect_humanoid_bridge/share/ament_index/resource_index/packages/kinect_humanoid_bridge\n'}
+[5.930724] (kinect_humanoid_bridge) StdoutLine: {'line': b'-- Symlinking: /home/brandon/kinect-humanoid-bridge/install/kinect_humanoid_bridge/share/kinect_humanoid_bridge/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[5.938938] (kinect_humanoid_bridge) StdoutLine: {'line': b'-- Symlinking: /home/brandon/kinect-humanoid-bridge/install/kinect_humanoid_bridge/share/kinect_humanoid_bridge/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[5.945345] (kinect_humanoid_bridge) StdoutLine: {'line': b'-- Symlinking: /home/brandon/kinect-humanoid-bridge/install/kinect_humanoid_bridge/share/kinect_humanoid_bridge/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[5.952712] (kinect_humanoid_bridge) StdoutLine: {'line': b'-- Symlinking: /home/brandon/kinect-humanoid-bridge/install/kinect_humanoid_bridge/share/kinect_humanoid_bridge/cmake/kinect_humanoid_bridgeConfig.cmake\n'}
+[5.967884] (kinect_humanoid_bridge) StdoutLine: {'line': b'-- Symlinking: /home/brandon/kinect-humanoid-bridge/install/kinect_humanoid_bridge/share/kinect_humanoid_bridge/cmake/kinect_humanoid_bridgeConfig-version.cmake\n'}
+[5.986124] (kinect_humanoid_bridge) StdoutLine: {'line': b'-- Symlinking: /home/brandon/kinect-humanoid-bridge/install/kinect_humanoid_bridge/share/kinect_humanoid_bridge/package.xml\n'}
+[6.002918] (kinect_humanoid_bridge) CommandEnded: {'returncode': 0}
+[6.009808] (-) TimerEvent: {}
+[6.034165] (kinect_humanoid_bridge) JobEnded: {'identifier': 'kinect_humanoid_bridge', 'rc': 0}
+[6.034420] (-) EventReactorShutdown: {}
